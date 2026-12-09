@@ -43,13 +43,16 @@
                 display: flex;
                 justify-content: space-between;
                 align-items: center;
-                gap: 30px;
+                gap: 5mm;
+                width: 76mm;
+                max-width: 100%;
                 padding-bottom: 30px;
                 img{
-                    height: 80px;
+                    height: 12mm;
                     width: auto;
                     max-width: 100%;
                     min-width: 0;
+                    flex: 0 1 auto;
                     object-fit: contain;
                 }
             }
