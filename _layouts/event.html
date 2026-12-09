@@ -33,6 +33,13 @@
           </div>
           {% endif %}
           <p class="common_pera description">{{ page.description }}</p>
+          {% if page.logos %}
+          <div class="event_logos">
+            {% for logo in page.logos %}
+              <img src="{{ site.baseurl }}/assets/images/logos/{{ logo.file }}" alt="{{ logo.alt | escape }}">
+            {% endfor %}
+          </div>
+          {% endif %}
           {% if page.cta_link %}
           <a href="{{ page.cta_link }}" class="common_btn" target="_blank">
             {% if page.cta_title %}
