@@ -30,10 +30,14 @@
                         list-style: disc;
                     }
                     .contact_people{
-                        gap: 40px;
+                        gap: 32px 80px;
                         flex-wrap: wrap;
-                        .contact_person .common_pera{
-                            margin: 0 0 4px;
+                        .contact_person{
+                            min-width: 0;
+                            .common_pera{
+                                margin: 0 0 4px;
+                                overflow-wrap: break-word;
+                            }
                         }
                     }
                 }
