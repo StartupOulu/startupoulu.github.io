@@ -9,16 +9,32 @@
                 margin-top:70px;
                 gap: 70px;
                 .supporter_img{
-                    width: 50%;
+                    width: 35%;
+                    flex-shrink: 0;
                     img{
                         width: 100%;
+                        aspect-ratio: 15 / 16;
+                        object-fit: cover;
+                        object-position: center top;
                     }
                 }
                 .content{
-                    width: 50%;
+                    width: 65%;
                     padding-top: 67px;
                     .common_pera{
                         color: $brand-color;
+                    }
+                    .contact_topics{
+                        margin: 0 0 1em;
+                        padding-left: 1.25em;
+                        list-style: disc;
+                    }
+                    .contact_people{
+                        gap: 40px;
+                        flex-wrap: wrap;
+                        .contact_person .common_pera{
+                            margin: 0 0 4px;
+                        }
                     }
                 }
             }
@@ -38,6 +54,7 @@
                     flex-direction: column;
                     .supporter_img{
                         width: 100%;
+                        max-width: 400px;
                         img{
                             width: 100%;
                         }
@@ -71,6 +88,7 @@
                     gap: 50px;
                     .supporter_img{
                         width: 100%;
+                        max-width: 400px;
                         img{
                             width: 100%;
                         }
