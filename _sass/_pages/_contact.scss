@@ -30,8 +30,8 @@
                         list-style: disc;
                     }
                     .contact_people{
-                        gap: 32px 80px;
-                        flex-wrap: wrap;
+                        flex-direction: column;
+                        gap: 24px;
                         .contact_person{
                             min-width: 0;
                             .common_pera{
