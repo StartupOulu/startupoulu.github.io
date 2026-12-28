@@ -67,6 +67,32 @@ body {
 // background colors
 
 
+.iframe_reload {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 5px 15px;
+  padding: 15px 20px;
+  font-size: 16px;
+  button {
+    min-height: 44px;
+    padding: 0 20px;
+    background: none;
+    border: 2px solid $brand-color;
+    color: $brand-color;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    // only with a mouse: on touch screens the hover colors stay after a tap
+    @media (hover: hover) {
+      &:hover {
+        background: $brand-color;
+        color: $white-color;
+      }
+    }
+  }
+}
 .iframe {
   overflow: hidden;
   position: relative; 
