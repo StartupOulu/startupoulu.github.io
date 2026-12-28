@@ -25,3 +25,19 @@
         }
     }
 }
+
+// phones: smaller text and padding so long Finnish words fit; breaking a word
+// is the fallback, otherwise one long word widens every card past the screen
+@media (max-width: 767.98px){
+    .blog_item .content{
+        .blog_title_single{
+            font-size: 18px;
+            padding: 25px 20px 0;
+            overflow-wrap: anywhere;
+        }
+        .common_pera{
+            padding: 0 20px 25px;
+            overflow-wrap: anywhere;
+        }
+    }
+}
