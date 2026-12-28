@@ -74,3 +74,10 @@
         }
     } 
 }
+// smallest phones: "StartupOulu" at the default 50px is wider than the screen
+@media (max-width: 359.98px){
+    .newsletter .newsletter_content .common_title{
+        font-size: 38px;
+        line-height: 46px;
+    }
+}
