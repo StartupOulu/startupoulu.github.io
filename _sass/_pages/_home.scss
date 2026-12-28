@@ -473,7 +473,6 @@
         }
         .service_image{
             width: 50%;
-            top: 112px;
         }
     }
     
@@ -508,6 +507,7 @@
         padding: 50px 0;
         .r2a_container{
             .user{
+                flex-wrap: wrap;
                 gap: 20px;
                 a{
                     gap: 10px;
@@ -554,11 +554,27 @@
         
     }
 }
+// phones: the image sits in the page flow above the heading, so it can never
+// cover the text however many lines the heading wraps to
+@media (max-width: 767.98px){
+    .service{
+        display: flex;
+        flex-direction: column;
+        .service_image{
+            position: static;
+            order: -1;
+            align-self: flex-end;
+            margin-bottom: 30px;
+        }
+        .r2a_container .services .services_items{
+            padding-top: 0;
+        }
+    }
+}
 @media (max-width: 575.98px){
     .service{
         .service_image {
             width: 70%;
-            top: 175px;
         }
     } 
 }
