@@ -4,7 +4,38 @@ layout: plain
 ---
 
 
+<!--
+  The embed service sometimes answers with a server error. The browser does not
+  tell our page about it, so visitors get a button that reloads only the table.
+-->
+<div class="iframe_reload">
+  <span>Table not loading?</span>
+  <button type="button" id="reload-table">Reload table</button>
+</div>
+
 <div class="iframe">
   <iframe src="https://embed.embednotion.com/cdaa805c1d7144d18c7729a48ce24bf1" scroll="yes">
   </iframe>
 </div>
+
+<script>
+  (function () {
+    var button = document.getElementById('reload-table');
+    var frame = document.querySelector('.iframe iframe');
+    var label = button.textContent;
+
+    function resetLabel() {
+      button.textContent = label;
+    }
+
+    button.addEventListener('click', function () {
+      // a new iframe, because changing src would add a step to the Back button
+      var fresh = frame.cloneNode(false);
+      fresh.addEventListener('load', resetLabel);
+      setTimeout(resetLabel, 3000); // the load event can come late on phones
+      button.textContent = 'Reloading…';
+      frame.parentNode.replaceChild(fresh, frame);
+      frame = fresh;
+    });
+  })();
+</script>
