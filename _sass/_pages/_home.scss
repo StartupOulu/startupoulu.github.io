@@ -395,10 +395,12 @@
         .banner{
             .r2a_container{
                 .main-banner-center{
+                    max-width: 100%;
                     .main-banner-h1-text{
                         font-size: 50px;
                         padding: 8px 1rem;
                         width: 298px;
+                        max-width: 100%;
                         line-height: 52px;
                         margin-bottom: 0px;
                     }
@@ -407,6 +409,7 @@
                         font-weight: 300;
                         margin-left: 0;
                         width: 280px;
+                        max-width: 100%;
                     }
                 }
             }
@@ -665,7 +668,8 @@
             }
         }
         .service_image{
-            top: -142px;
+            width: 40%;
+            top: -40px;
         }
     }  
 
