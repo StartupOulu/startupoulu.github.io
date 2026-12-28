@@ -321,7 +321,7 @@
 
 // copyright section css =========
 
-// partner logos: all 10 in one row, or 5 per row when the footer is narrow.
+// partner logos: all 11 in one row, or 4 + 4 + 3 when the footer is narrow.
 // The switch and the logo height follow the footer's own width (container
 // query + cqi), so no logo can push the row past the screen edge.
 .copyright{
@@ -329,22 +329,26 @@
     container-type: inline-size;
     .partner_grid{
         display: grid;
-        grid-template-columns: repeat(10, 1fr);
+        grid-template-columns: repeat(11, 1fr);
         gap: clamp(8px, 2cqi, 20px);
         align-items: center;
         justify-items: center;
         img{
             max-width: 100%;
-            max-height: min(70px, 3.4cqi); // 70px = the PNGs' own height; widest logo (~2.3:1) still fits its cell
+            max-height: min(70px, 3.4cqi); // 70px = the PNGs' own height; max-width keeps the widest logos (~2.3:1) in their cell
             height: auto;
         }
     }
 }
 @container (max-width: 900px){
     .copyright .partner_grid{
-        grid-template-columns: repeat(5, 1fr);
+        grid-template-columns: repeat(8, 1fr); // each logo spans 2, so the last row of 3 can be centered
         img{
+            grid-column: span 2;
             max-height: min(70px, 7.5cqi);
+            &:nth-child(9){
+                grid-column: 2 / span 2;
+            }
         }
     }
 }
