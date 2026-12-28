@@ -110,3 +110,12 @@
     }
 }
 @media (min-width: 992px) and (max-width: 1199.98px){}
+
+// widths where the text column is narrower than "BusinessOulu" at the default
+// 50px, which made the whole page wider than the screen
+@media (max-width: 409.98px), (min-width: 768px) and (max-width: 859.98px){
+    .contact_support .content .common_title{
+        font-size: 34px;
+        line-height: 42px;
+    }
+}
